@@ -39,13 +39,13 @@ function Navbar (){
         )}
 
         {loggedIn.username ?
-        <div>
+        <div className="NavIcons">
           <Link to="/writearticle"><TfiMarkerAlt size={50} className="WriteArticleLogo"/></Link>
           <Link to="/users/logout"><img src={loggedIn.avatar_url} className="LogInLogo AvatarSignInLogo"/></Link>
           <Link to="/myaccount/viewmyarticles"><MdManageAccounts size={50} style={{marginLeft: "35px"}} className="SettingsLogo" /></Link>
         </div> 
         : 
-        <div>
+        <div className="NavIcons">
           <Link to="/writearticle"><TfiMarkerAlt size={50} className="WriteArticleLogo"/></Link>
           <Link to="/users/login"><LuUserCircle2 className="LogInLogo" size={50} /></Link>
 
